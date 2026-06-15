@@ -1,0 +1,70 @@
+{
+  "siteId": "dowager-hump-reduction",
+  "generatedAt": "2026-06-05T15:30:09.233704",
+  "categories": [
+    "beginner-dowager-hump-reduction",
+    "advanced-dowager-hump-reduction",
+    "tips-dowager-hump-reduction",
+    "history-dowager-hump-reduction",
+    "trending-dowager-hump-reduction",
+    "tutorials-dowager-hump-reduction"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-dowager-hump-reduction",
+      "category_name": "Beginner Dowager Hump Reduction"
+    },
+    {
+      "category_slug": "advanced-dowager-hump-reduction",
+      "category_name": "Advanced Dowager Hump Reduction"
+    },
+    {
+      "category_slug": "tips-dowager-hump-reduction",
+      "category_name": "Dowager Hump Reduction Tips"
+    },
+    {
+      "category_slug": "history-dowager-hump-reduction",
+      "category_name": "Dowager Hump Reduction History"
+    },
+    {
+      "category_slug": "trending-dowager-hump-reduction",
+      "category_name": "Trending Dowager Hump Reduction"
+    },
+    {
+      "category_slug": "tutorials-dowager-hump-reduction",
+      "category_name": "Dowager Hump Reduction Tutorials"
+    }
+  ],
+  "articleCount": 108,
+  "design": {
+    "site_id": "dowager-hump-reduction",
+    "color_scheme": {
+      "name": "Sunset Rose",
+      "primary": "#be123c",
+      "secondary": "#fb7185",
+      "accent": "#fda4af",
+      "background": "#fff1f2",
+      "text": "#881337",
+      "light": "#ffe4e6"
+    },
+    "font": {
+      "name": "Montserrat",
+      "family": "'Montserrat', sans-serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap');"
+    },
+    "layout": "centered-wide",
+    "border_radius": "4px",
+    "box_shadow": "none",
+    "article_card_style": "minimal",
+    "header_style": "minimal",
+    "footer_style": "standard",
+    "modules": [
+      "category-highlights",
+      "about-widget",
+      "social-links",
+      "newsletter-signup"
+    ],
+    "site_title": "Dowager Hump Reduction Central",
+    "articles_per_row": 4
+  }
+}
